@@ -1,0 +1,4 @@
+../Core/Src/led7_segment.c:13:6:display7SEG	11
+../Core/Src/led7_segment.c:111:6:enableLed	5
+../Core/Src/led7_segment.c:142:6:clearLed	1
+../Core/Src/led7_segment.c:149:6:update7SEG	1

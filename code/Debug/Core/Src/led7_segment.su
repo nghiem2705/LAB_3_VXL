@@ -1,0 +1,4 @@
+../Core/Src/led7_segment.c:13:6:display7SEG	16	static
+../Core/Src/led7_segment.c:111:6:enableLed	16	static
+../Core/Src/led7_segment.c:142:6:clearLed	8	static
+../Core/Src/led7_segment.c:149:6:update7SEG	16	static
